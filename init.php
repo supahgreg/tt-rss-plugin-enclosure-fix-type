@@ -1,8 +1,5 @@
 <?php
 
-use andreskrey\Readability\Readability;
-use andreskrey\Readability\Configuration;
-
 class Af_Enclosure_Fix_Type extends Plugin {
 
 	/* @var PluginHost $host */
