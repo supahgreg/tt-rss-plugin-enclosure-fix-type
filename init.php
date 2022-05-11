@@ -61,6 +61,9 @@ class Af_Enclosure_Fix_Type extends Plugin {
 		if (!is_array($enabled_feeds) || array_search($feed, $enabled_feeds) === FALSE)
 			return $enc;
 
+		// TODO: php7 compatibility needs to be officially dropped at some point
+
+		// @phpstan-ignore-next-line
 		$headers = get_headers($enc->link, 1);
 
 		if (is_array($headers) && isset($headers["Content-Type"])) {
